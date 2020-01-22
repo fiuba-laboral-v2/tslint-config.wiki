@@ -1,1 +1,1 @@
-Welcome to the tslint-config wiki!
+[Convenciones](https://github.com/fiuba-laboral-v2/tslint-config/wiki/Convenciones)
