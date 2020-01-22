@@ -1,6 +1,6 @@
 1) Las carpetas y archivos que refieren a entidades (en singular) como `Database`, `Environment`, `Admin`, `Logger` van en mayúscula. Exceptuamos los archivos que exportan una instancia de una clase (por ejemplo, `export apolloClient = new ApolloClient` va a resultar en `apolloClient.ts`)
 
-2) Las carpetas y archivos que actúan como contenedores (en general, en plural) como `graphql`, `config`, `models`, `migrations`, `defaultTranslations`, `queries`, `fieldTypes` van en minúscula.
+2) Las carpetas y archivos que actúan como contenedores (en general, en plural) como `graphql`, `config`, `models`, `migrations`, `defaultTranslations`, `queries`, `fieldTypes` van en minúscula. También los "sustantivos comunes", como `compontent` y `container` dentro de `NavBar`.
 
 3) Si hay un default export nombrado, llamarlo igual que al archivo (ejemplo: `export default Database` en `Database.ts`)
 
